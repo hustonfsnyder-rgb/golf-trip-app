@@ -1,0 +1,21 @@
+{
+  "name": "Timmy's Golf Getaway",
+  "short_name": "GolfGetaway",
+  "description": "Track Timmy's Golf Getaway scores, teams, CTPs and payouts completely offline",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#166534",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
